@@ -1,0 +1,1 @@
+Custom components in Oracle Bots (OMCe) are a very powerful features, currently allowing you to leverage a node.js powered API backend into bot functionalities.  This page will explain how custom components work in Oracle Chabots.
